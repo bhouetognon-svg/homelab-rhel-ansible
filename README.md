@@ -43,10 +43,10 @@ L'inventaire utilise l'adresse privée de ma VM (réseau NAT VMware).
 - Diagnostiquer un refus SELinux avec ausearch et le corriger sans
   désactiver SELinux
 - Écrire un playbook idempotent et comprendre become
+- Créer une règle SELinux permanente avec semanage fcontext
 
 ## Prochaines étapes
 
-- SELinux avancé : site dans /srv/monsite avec semanage fcontext
 - Durcissement SSH (clé uniquement, root interdit)
 - Seconde machine gérée par le même playbook
 - Structuration du playbook en rôle Ansible
