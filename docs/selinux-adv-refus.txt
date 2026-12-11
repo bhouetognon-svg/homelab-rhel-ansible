@@ -1,0 +1,20 @@
+----
+time->Sun Dec  6 19:11:10 2026
+type=PROCTITLE msg=audit(1796580670.969:991): proctitle=2F7573722F7362696E2F6874747064002D44464F524547524F554E44
+type=SYSCALL msg=audit(1796580670.969:991): arch=c000003e syscall=262 success=no exit=-13 a0=ffffff9c a1=7effe000f658 a2=7efff17d9900 a3=0 items=0 ppid=1254 pid=13247 auid=4294967295 uid=48 gid=48 euid=48 suid=48 fsuid=48 egid=48 sgid=48 fsgid=48 tty=(none) ses=4294967295 comm="httpd" exe="/usr/sbin/httpd" subj=system_u:system_r:httpd_t:s0 key=(null)
+type=AVC msg=audit(1796580670.969:991): avc:  denied  { getattr } for  pid=13247 comm="httpd" path="/srv/monsite/index.html" dev="dm-0" ino=2441352 scontext=system_u:system_r:httpd_t:s0 tcontext=unconfined_u:object_r:var_t:s0 tclass=file permissive=0
+----
+time->Sun Dec  6 19:11:10 2026
+type=PROCTITLE msg=audit(1796580670.970:992): proctitle=2F7573722F7362696E2F6874747064002D44464F524547524F554E44
+type=SYSCALL msg=audit(1796580670.970:992): arch=c000003e syscall=262 success=no exit=-13 a0=ffffff9c a1=7effe000f738 a2=7efff17d9900 a3=100 items=0 ppid=1254 pid=13247 auid=4294967295 uid=48 gid=48 euid=48 suid=48 fsuid=48 egid=48 sgid=48 fsgid=48 tty=(none) ses=4294967295 comm="httpd" exe="/usr/sbin/httpd" subj=system_u:system_r:httpd_t:s0 key=(null)
+type=AVC msg=audit(1796580670.970:992): avc:  denied  { getattr } for  pid=13247 comm="httpd" path="/srv/monsite/index.html" dev="dm-0" ino=2441352 scontext=system_u:system_r:httpd_t:s0 tcontext=unconfined_u:object_r:var_t:s0 tclass=file permissive=0
+----
+time->Sun Dec  6 19:18:06 2026
+type=PROCTITLE msg=audit(1796581086.124:1023): proctitle=2F7573722F7362696E2F6874747064002D44464F524547524F554E44
+type=SYSCALL msg=audit(1796581086.124:1023): arch=c000003e syscall=262 success=no exit=-13 a0=ffffff9c a1=7efff000f658 a2=7efffdd1f900 a3=0 items=0 ppid=1254 pid=13245 auid=4294967295 uid=48 gid=48 euid=48 suid=48 fsuid=48 egid=48 sgid=48 fsgid=48 tty=(none) ses=4294967295 comm="httpd" exe="/usr/sbin/httpd" subj=system_u:system_r:httpd_t:s0 key=(null)
+type=AVC msg=audit(1796581086.124:1023): avc:  denied  { getattr } for  pid=13245 comm="httpd" path="/srv/monsite/index.html" dev="dm-0" ino=2441352 scontext=system_u:system_r:httpd_t:s0 tcontext=unconfined_u:object_r:var_t:s0 tclass=file permissive=0
+----
+time->Sun Dec  6 19:18:06 2026
+type=PROCTITLE msg=audit(1796581086.124:1024): proctitle=2F7573722F7362696E2F6874747064002D44464F524547524F554E44
+type=SYSCALL msg=audit(1796581086.124:1024): arch=c000003e syscall=262 success=no exit=-13 a0=ffffff9c a1=7efff000f738 a2=7efffdd1f900 a3=100 items=0 ppid=1254 pid=13245 auid=4294967295 uid=48 gid=48 euid=48 suid=48 fsuid=48 egid=48 sgid=48 fsgid=48 tty=(none) ses=4294967295 comm="httpd" exe="/usr/sbin/httpd" subj=system_u:system_r:httpd_t:s0 key=(null)
+type=AVC msg=audit(1796581086.124:1024): avc:  denied  { getattr } for  pid=13245 comm="httpd" path="/srv/monsite/index.html" dev="dm-0" ino=2441352 scontext=system_u:system_r:httpd_t:s0 tcontext=unconfined_u:object_r:var_t:s0 tclass=file permissive=0

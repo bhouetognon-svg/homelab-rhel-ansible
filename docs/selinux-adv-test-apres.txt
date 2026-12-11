@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Date: Sun, 06 Dec 2026 18:20:54 GMT
+Server: Apache/2.4.63 (Red Hat Enterprise Linux)
+Last-Modified: Sun, 06 Dec 2026 18:09:51 GMT
+ETag: "20-661fb03f8ae74"
+Accept-Ranges: bytes
+Content-Length: 32
+Content-Type: text/html; charset=UTF-8
+
