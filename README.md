@@ -20,6 +20,7 @@ documentation et des preuves pour chaque exercice.
 | 2 | [Serveur web Apache](docs/02-serveur-web-httpd.md) | Installation de httpd, ouverture du port 80 dans firewalld, test avant/après |
 | 3 | [SELinux et Apache](docs/03-selinux-httpd.md) | Blocage provoqué (403), lecture de l'audit, correction avec restorecon |
 | 4 | [Automatisation avec Ansible](docs/04-ansible-apache.md) | Inventaire, playbook idempotent, exécution avec become |
+| 5 | [SELinux avancé](docs/05-selinux-avance.md) | Site dans /srv/monsite, semanage fcontext, restorecon |
 
 ## Structure du dépôt
 
