@@ -1,0 +1,28 @@
+---
+- name: Durcissement SSH
+  hosts: rhel
+  become: true
+  tasks:
+    - name: Déployer la configuration de durcissement
+      ansible.builtin.copy:
+        dest: /etc/ssh/sshd_config.d/00-hardening.conf
+        owner: root
+        group: root
+        mode: "0600"
+        content: |
+          PermitRootLogin no
+          PasswordAuthentication no
+          KbdInteractiveAuthentication no
+          PubkeyAuthentication yes
+          MaxAuthTries 3
+          LoginGraceTime 30
+          X11Forwarding no
+          AllowUsers mj
+        validate: /usr/sbin/sshd -t -f %s
+      notify: Recharger sshd
+
+  handlers:
+    - name: Recharger sshd
+      ansible.builtin.service:
+        name: sshd
+        state: reloaded
