@@ -1,0 +1,26 @@
+---
+- name: Installer Apache
+  ansible.builtin.dnf:
+    name: "{{ apache_package }}"
+    state: present
+
+- name: Démarrer et activer Apache
+  ansible.builtin.service:
+    name: "{{ apache_service }}"
+    state: started
+    enabled: true
+
+- name: Ouvrir le service dans firewalld
+  ansible.posix.firewalld:
+    service: "{{ apache_firewalld_service }}"
+    permanent: true
+    immediate: true
+    state: enabled
+
+- name: Déployer la page d'accueil
+  ansible.builtin.copy:
+    content: "{{ apache_page_content }}"
+    dest: /var/www/html/index.html
+    owner: root
+    group: root
+    mode: "0644"

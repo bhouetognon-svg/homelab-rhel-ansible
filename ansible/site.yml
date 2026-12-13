@@ -1,0 +1,7 @@
+---
+- name: Configuration du serveur RHEL
+  hosts: rhel
+  become: true
+  roles:
+    - apache
+    - ssh_hardening

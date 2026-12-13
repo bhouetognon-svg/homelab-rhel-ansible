@@ -22,6 +22,7 @@ documentation et des preuves pour chaque exercice.
 | 4 | [Automatisation avec Ansible](docs/04-ansible-apache.md) | Inventaire, playbook idempotent, exécution avec become |
 | 5 | [SELinux avancé](docs/05-selinux-avance.md) | Site dans /srv/monsite, semanage fcontext, restorecon |
 | 6 | [Durcissement SSH](docs/06-durcissement-ssh.md) | Clé uniquement, root interdit, playbook avec validation et handler |
+| 7 | [Rôles Ansible](docs/07-roles-ansible.md) | Playbooks réorganisés en rôles paramétrables (defaults, template, handler) |
 
 ## Structure du dépôt
 
@@ -29,6 +30,8 @@ documentation et des preuves pour chaque exercice.
 - ansible/inventory.ini : inventaire des machines
 - ansible/playbooks/apache.yml : playbook Apache (dnf, service, firewalld, page web)
 - ansible/playbooks/ssh-hardening.yml : durcissement SSH (clé uniquement, root interdit)
+- ansible/site.yml : playbook principal qui appelle les rôles
+- ansible/roles/ : rôles apache et ssh_hardening
 - configs/ : fichiers de configuration récupérés de la VM
 
 ## Rejouer le playbook
@@ -48,8 +51,8 @@ L'inventaire utilise l'adresse privée de ma VM (réseau NAT VMware).
 - Écrire un playbook idempotent et comprendre become
 - Créer une règle SELinux permanente avec semanage fcontext
 - Durcir SSH et valider une configuration avant de la déployer
+- Structurer l'automatisation en rôles Ansible réutilisables
 
 ## Prochaines étapes
 
 - Seconde machine gérée par le même playbook
-- Structuration du playbook en rôle Ansible

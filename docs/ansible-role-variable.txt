@@ -1,0 +1,10 @@
+
+PLAY [Configuration du serveur RHEL] *******************************************
+
+TASK [Gathering Facts] *********************************************************
+[ERROR]: Task failed: Incorrect sudo password
+fatal: [rhel10]: FAILED! => {"changed": false, "msg": "Task failed: Incorrect sudo password"}
+
+PLAY RECAP *********************************************************************
+rhel10                     : ok=0    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+

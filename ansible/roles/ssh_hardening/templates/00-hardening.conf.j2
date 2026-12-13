@@ -1,0 +1,8 @@
+PermitRootLogin {{ ssh_permit_root_login }}
+PasswordAuthentication {{ ssh_password_authentication }}
+KbdInteractiveAuthentication no
+PubkeyAuthentication yes
+MaxAuthTries {{ ssh_max_auth_tries }}
+LoginGraceTime {{ ssh_login_grace_time }}
+X11Forwarding {{ ssh_x11_forwarding }}
+AllowUsers {{ ssh_allow_users | join(' ') }}

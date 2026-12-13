@@ -1,0 +1,5 @@
+---
+apache_package: httpd
+apache_service: httpd
+apache_firewalld_service: http
+apache_page_content: "<h1>Homelab RHEL 10 - BTS SIO SISR (déployé avec Ansible)</h1>\n"

@@ -1,0 +1,24 @@
+
+PLAY [Configuration du serveur RHEL] *******************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [rhel10]
+
+TASK [apache : Installer Apache] ***********************************************
+ok: [rhel10]
+
+TASK [apache : Démarrer et activer Apache] *************************************
+ok: [rhel10]
+
+TASK [apache : Ouvrir le service dans firewalld] *******************************
+ok: [rhel10]
+
+TASK [apache : Déployer la page d'accueil] *************************************
+ok: [rhel10]
+
+TASK [ssh_hardening : Déployer la configuration de durcissement SSH] ***********
+ok: [rhel10]
+
+PLAY RECAP *********************************************************************
+rhel10                     : ok=6    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
