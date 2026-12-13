@@ -2,9 +2,38 @@
 PLAY [Configuration du serveur RHEL] *******************************************
 
 TASK [Gathering Facts] *********************************************************
-[ERROR]: Task failed: Incorrect sudo password
-fatal: [rhel10]: FAILED! => {"changed": false, "msg": "Task failed: Incorrect sudo password"}
+ok: [rhel10]
+
+TASK [apache : Installer Apache] ***********************************************
+ok: [rhel10]
+
+TASK [apache : Démarrer et activer Apache] *************************************
+ok: [rhel10]
+
+TASK [apache : Ouvrir le service dans firewalld] *******************************
+ok: [rhel10]
+
+TASK [apache : Déployer la page d'accueil] *************************************
+ok: [rhel10]
+
+TASK [ssh_hardening : Déployer la configuration de durcissement SSH] ***********
+--- before: /etc/ssh/sshd_config.d/00-hardening.conf
++++ after: /home/mj/.ansible/tmp/ansible-local-25993y_tzvpxt/tmplvh0lb13/00-hardening.conf.j2
+@@ -2,7 +2,7 @@
+ PasswordAuthentication no
+ KbdInteractiveAuthentication no
+ PubkeyAuthentication yes
+-MaxAuthTries 3
++MaxAuthTries 4
+ LoginGraceTime 30
+ X11Forwarding no
+ AllowUsers mj
+
+changed: [rhel10]
+
+RUNNING HANDLER [ssh_hardening : Recharger sshd] *******************************
+changed: [rhel10]
 
 PLAY RECAP *********************************************************************
-rhel10                     : ok=0    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+rhel10                     : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
 
