@@ -23,6 +23,7 @@ documentation et des preuves pour chaque exercice.
 | 5 | [SELinux avancé](docs/05-selinux-avance.md) | Site dans /srv/monsite, semanage fcontext, restorecon |
 | 6 | [Durcissement SSH](docs/06-durcissement-ssh.md) | Clé uniquement, root interdit, playbook avec validation et handler |
 | 7 | [Rôles Ansible](docs/07-roles-ansible.md) | Playbooks réorganisés en rôles paramétrables (defaults, template, handler) |
+| 8 | [Deux machines](docs/08-deux-machines.md) | Clone, identité propre, adresses fixes, un playbook sur deux serveurs |
 
 ## Structure du dépôt
 
@@ -52,7 +53,7 @@ L'inventaire utilise l'adresse privée de ma VM (réseau NAT VMware).
 - Créer une règle SELinux permanente avec semanage fcontext
 - Durcir SSH et valider une configuration avant de la déployer
 - Structurer l'automatisation en rôles Ansible réutilisables
+- Cloner une VM correctement et gérer plusieurs machines avec les mêmes rôles
 
 ## Prochaines étapes
 
-- Seconde machine gérée par le même playbook

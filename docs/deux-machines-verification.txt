@@ -1,0 +1,16 @@
+[WARNING]: Host 'rhel10' is using the discovered Python interpreter at '/usr/bin/python3.12', but future installation of another Python interpreter could cause a different interpreter to be discovered. See https://docs.ansible.com/ansible-core/2.19/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Host 'rhel10-node2' is using the discovered Python interpreter at '/usr/bin/python3.12', but future installation of another Python interpreter could cause a different interpreter to be discovered. See https://docs.ansible.com/ansible-core/2.19/reference_appendices/interpreter_discovery.html for more information.
+rhel10 | CHANGED | rc=0 >>
+rhel10
+bc5c72e61049469380ae4a1e0a99615e
+172.16.218.50 
+256 SHA256:oz/6yzgq4tneR3mAzGHuhML/rQPE1Ffh8+ybNayL7/Q no comment (ED25519)
+Enforcing
+active
+rhel10-node2 | CHANGED | rc=0 >>
+rhel10-node2
+d69469783c9f46d38c4820bdca228f30
+172.16.218.51 
+256 SHA256:8qMMOq4jIl/iUGAwtZlz7cnvyLz5/Ysulk7T+CFIEJI root@rhel10-node2 (ED25519)
+Enforcing
+active
